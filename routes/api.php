@@ -13,5 +13,5 @@ use App\Http\Controllers\Api\AlatKesehatanApiController;
 Route::get('/alat', [AlatKesehatanApiController::class, 'index']);
 Route::get('/alat/{id}', [AlatKesehatanApiController::class, 'show']);
 Route::post('/alat', [AlatKesehatanApiController::class, 'store']);
-Route::post('/alat/{id}', [AlatKesehatanApiController::class, 'update']);
+Route::put('/alat/{id}', [AlatKesehatanApiController::class, 'update']);
 Route::delete('/alat/{id}', [AlatKesehatanApiController::class, 'destroy']);
